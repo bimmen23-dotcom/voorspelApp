@@ -1,0 +1,10 @@
+project_id = "voorspel-app"
+
+[functions.sync_fixtures]
+verify_jwt = false
+
+[functions.lock_markets]
+verify_jwt = false
+
+[functions.settle_fixture]
+verify_jwt = false
